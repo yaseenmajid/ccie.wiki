@@ -1,4 +1,4 @@
 * how to create vLAN
-> configure terminal
-> vlan ABCD
-> Vlan interface 
+> *configure terminal
+> *vlan ABCD
+> *Vlan interface 
